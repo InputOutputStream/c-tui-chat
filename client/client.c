@@ -13,6 +13,8 @@
 #include <chat.h>
 #include <client.h>
 
+
+
 // Global variables
 pthread_mutex_t chats_mutex = PTHREAD_MUTEX_INITIALIZER;
 static client_t local_clients_list[MAX_CLIENT];
